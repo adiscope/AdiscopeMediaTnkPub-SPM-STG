@@ -23,13 +23,13 @@ let package = Package(
         ),
         .binaryTarget(
             name: "AdiscopeMediaTnkPub",
-            url: "https://github.com/adiscope/AdiscopeMediaTnkPub-SPM-STG/releases/download/5.7.0-rc.1/AdiscopeMediaTnkPub.xcframework.zip",
-            checksum: "f175813c6a2e3723fb3a73f59d7c8e3c0eb13acdb5c1d75953aac0b7e0cdf72a"
+            url: "https://github.com/adiscope/AdiscopeMediaTnkPub-SPM-STG/releases/download/5.7.0-rc.2/AdiscopeMediaTnkPub.xcframework.zip",
+            checksum: "80736bc46f0e5503cc089ac18a138d3fe27af99e9952988691545581fdea9846"
         ),
         .binaryTarget(
             name: "TnkPubSdk",
-            url: "https://github.com/adiscope/AdiscopeMediaTnkPub-SPM-STG/releases/download/5.7.0-rc.1/TnkPubSdk.xcframework.zip",
-            checksum: "202f95101e7f4153f6922825464c7292719cc01a754a06dfb79529ba974163e2"
+            url: "https://github.com/adiscope/AdiscopeMediaTnkPub-SPM-STG/releases/download/5.7.0-rc.2/TnkPubSdk.xcframework.zip",
+            checksum: "0d605ded1029ede00748e2668dda0ce9ebf65e0f04b25344be13a0ecfe3a5d5d"
         ),
     ]
 )
